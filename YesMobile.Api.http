@@ -1,0 +1,6 @@
+@YesMobile.Api_HostAddress = http://localhost:5177
+
+GET {{YesMobile.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
